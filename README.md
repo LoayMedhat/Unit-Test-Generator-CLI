@@ -12,7 +12,7 @@ A command-line tool that automatically generates `pytest` unit tests for Python 
 1. **Clone the repository**
 
    ```bash
-   git clone <repo-url>
+   git clone <https://github.com/LoayMedhat/Unit-Test-Generator-CLI>
    cd CLI
    ```
 
